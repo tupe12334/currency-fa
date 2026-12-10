@@ -82,6 +82,10 @@ Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTIN
 
 If you find a bug or want to request a new feature, please [open an issue](https://github.com/tupe12334/currency-fa/issues) on the GitHub repository.
 
+## Related projects
+
+- [moadim](https://moadim.io/) — loop engineering: build, schedule & run agent loops.
+
 ## Author
 
 Ofek Gabay (<ofek.gabay.he@gmail.com>)
